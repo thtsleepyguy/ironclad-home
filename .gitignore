@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.vercel/
+.vercel-global/
+.taste-skill/
+.hallmark/
+.design-reference.tsx
+reference-sheet.jpg
+build-warnings.log
+graphify-out/
+review/
