@@ -111,7 +111,7 @@ function App() {
           <h2 id="estimate-title">Get an estimate</h2>
           <p>Put together a project brief you can save and share with a contractor.</p>
         </header>
-        <form onSubmit={event => {
+        <form onChange={() => setRequest(null)} onSubmit={event => {
           event.preventDefault();
           const fields = new FormData(event.currentTarget);
           setRequest({ work: fields.get('work'), timing: fields.get('timing'), description: fields.get('description').trim() });
