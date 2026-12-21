@@ -54,7 +54,7 @@ function App() {
         <Cta label="Get an estimate" />
       </nav>
     </header>
-    <article id="content">
+    <main id="content">
       <section className="hero" aria-labelledby="hero-title">
         <img className="hero-photo" src="/assets/home.webp" alt="" fetchPriority="high" width="768" height="512" />
         <section className="wrap hero-copy">
@@ -128,7 +128,7 @@ function App() {
           </output>}
         </form>
       </section>
-    </article>
+    </main>
     <footer><section className="wrap footer-inner"><Brand /><p>Portfolio project by <a href="https://wajdan.is-a.dev/">Wajdan Ali</a></p></section></footer>
   </>;
 }
